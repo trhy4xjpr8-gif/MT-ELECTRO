@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MT ELECTRO - Commander</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-bolt"></i> MT ELECTRO
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="menu.html">Menu</a>
+                <a href="commande.html" class="active">Commander</a>
+                <a href="contacte.html">Contact</a>
+            </div>
+            <a href="commande.html" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1><i class="fas fa-shopping-cart"></i> Finaliser votre commande</h1>
+    </section>
+
+    <div class="commande-container">
+        <div class="cart-section">
+            <h2>Votre Panier</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total : </strong> 
+                <span id="cart-total-price">0 FCFA</span>
+            </div>
+        </div>
+
+        <div class="checkout-section">
+            <h2>Informations de Livraison</h2>
+            <form id="order-form">
+                <input type="text" id="nom" placeholder="Nom complet" required>
+                <input type="tel" id="telephone" value="+223 " placeholder="Téléphone" required>
+                <textarea id="adresse" rows="4" placeholder="Adresse complète de livraison" required></textarea>
+                <input type="text" id="ville" value="Bamako" placeholder="Ville" required>
+                
+                <select id="paiement" required>
+                    <option value="">Mode de paiement</option>
+                    <option value="orange">Orange Money</option>
+                    <option value="wave">Wave</option>
+                    <option value="moov">Moov Money</option>
+                    <option value="cash">Paiement à la livraison</option>
+                </select>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-lock"></i> Valider la Commande
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 MT ELECTRO - KAYES, Mali | Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
